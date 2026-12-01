@@ -23,7 +23,7 @@
 </p>
 <p align="center" class="language" title="Language selection">
 <a href="readme/README_en_us.md">English</a> | 
-<b>简体中文</b> | 
+<b>ไทย</b> | 
 <a href="readme/README_fr_fr.md">Français</a> |
 <a href="readme/README_zh_tw.md">繁體中文</a>
 </p>
